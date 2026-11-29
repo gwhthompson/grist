@@ -1,6 +1,6 @@
 # Pinned by digest so builds are reproducible. The publish workflow's daily run bumps
 # this line when gristlabs/grist:stable moves.
-FROM gristlabs/grist:stable@sha256:c2221950675081c79a06a44c27f8c65cc96c43d93d76f2b3214d8dbdff709355
+FROM gristlabs/grist:stable@sha256:5a64d8ab13357582e7846a0fb12b18b23f3273416a62b524d73f174b4353d827
 
 RUN apt-get update && apt-get install -y --no-install-recommends openssl ca-certificates && \
     python3 -m pip install --no-cache-dir sqids python-ulid html2text policyengine-uk && \
